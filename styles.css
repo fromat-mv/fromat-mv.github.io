@@ -406,6 +406,8 @@ a {
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 13px;
   color: #d7e0ee;
+  overflow-x: auto;
+  max-width: 100%;
 }
 
 .footer {
